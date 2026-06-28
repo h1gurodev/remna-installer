@@ -5,10 +5,8 @@
 пункты в меню.
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/USER/REPO/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/h1gurodev/remna-installer/refs/heads/main/install.sh)
 ```
-
-> Замените `USER/REPO` на свой репозиторий после публикации.
 
 ## Возможности
 
